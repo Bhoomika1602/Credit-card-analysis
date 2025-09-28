@@ -1,0 +1,6 @@
+This folder is for the credit card dataset.
+
+You can download the dataset from Kaggle:
+https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud?resource=download
+
+Place the downloaded 'creditcard.csv' file in this folder before running the notebook.
